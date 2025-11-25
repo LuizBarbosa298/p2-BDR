@@ -136,7 +136,7 @@ BEGIN
     INSERT INTO Ordens (prod_codigo, dt_inicio, maq_id, autor_id, status)
     VALUES (p_prod_codigo, CURRENT_DATE(), p_maq_id, p_autor_id, 'EM PRODUÇÃO');
 
-    SELECT CONCAT('✅ Nova Ordem (ID: ', LAST_INSERT_ID(), ') registrada.') AS Feedback_Sistema;
+    SELECT CONCAT('Nova Ordem (ID: ', LAST_INSERT_ID(), ') registrada.') AS Feedback_Sistema;
 END //
 
 DELIMITER ;
